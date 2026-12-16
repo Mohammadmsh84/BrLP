@@ -1,0 +1,19 @@
+# Local, licensed research data and generated files; never publish these.
+pairs.csv
+work/
+models/
+.venv/
+__pycache__/
+results/
+persistence_results/
+brlp_*/
+*.nii
+*.nii.gz
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.zip
+*.csv
+!pairs.example.csv
+weight_download_status.json
