@@ -1,3 +1,5 @@
+> **Course project — Phase 2:** [Completed BrLP reproduction pilot, aggregate results, report and reproduction instructions](Phase2/README.md). This extension uses the official BrLP code below.
+
 ![brlp](assets/readme-brlp-v2.png)
 
 <p align="center">

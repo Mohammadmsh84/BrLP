@@ -9,7 +9,11 @@ OUT="${2:-results/brlp_m${M}}"
 PAIRS="${PAIRS:-pairs.csv}"
 # Keep all data, weights, evaluation outputs and subject metadata local.
 python run_brlp.py --work "$WORK_DIR" --pairs "$PAIRS" --output "$OUT/predictions" --m "$M" --batch "$BATCH" "${@:3}"
-python segment_predictions.py --predictions "$OUT/predictions"
+if [[ "${SYNTHSEG_BACKEND:-freesurfer}" == "standalone" ]]; then
+    bash segment_standalone.sh "$OUT/predictions"
+else
+    python segment_predictions.py --predictions "$OUT/predictions"
+fi
 grid_args=()
 if [ "${SAVE_GRIDS:-0}" = "1" ]; then grid_args+=(--save-grids); fi
 python evaluate.py --work "$WORK_DIR" --pairs "$PAIRS" --method brlp --predictions "$OUT/predictions" --output "$OUT/evaluation" "${grid_args[@]}"

@@ -1,0 +1,12 @@
+method,metric,n,mean,sample_sd
+brlp,mse,3,0.002533250,0.000488901
+brlp,ssim,3,0.928598191,0.006959018
+brlp,mae_hippocampus_pctpt,3,0.027658745,0.007527479
+brlp,mae_amygdala_pctpt,3,0.013064553,0.009935353
+brlp,mae_lateral_ventricle_pctpt,3,0.058580123,0.020839413
+brlp,mae_thalamus_pctpt,3,0.039658658,0.026495326
+brlp,mae_csf_pctpt,3,1.846500256,0.344635547
+brlp,mse_brain_union,3,0.009044401,0.002001208
+brlp,ssim_brain_union,3,0.852762759,0.011673544
+brlp,global_latent_uncertainty,3,0.153309355,0.020298585
+brlp,spearman_voxel_uncertainty_vs_sq_error,3,-0.024628811,0.080897223

@@ -1,0 +1,2 @@
+metric,pilot_mean,pilot_sample_sd,paper_mean,paper_sd,source
+spearman_voxel_uncertainty_vs_sq_error,-0.024628811,0.080897223,0.63,0.11,Section 5.6.3

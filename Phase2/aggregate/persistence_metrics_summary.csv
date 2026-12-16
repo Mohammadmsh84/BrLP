@@ -1,0 +1,10 @@
+method,metric,n,mean,sample_sd
+persistence,mse,3,0.001135980,0.000356310
+persistence,ssim,3,0.962832505,0.005376941
+persistence,mae_hippocampus_pctpt,3,0.004377033,0.000948472
+persistence,mae_amygdala_pctpt,3,0.000911505,0.000602992
+persistence,mae_lateral_ventricle_pctpt,3,0.085304158,0.086394611
+persistence,mae_thalamus_pctpt,3,0.002497805,0.002594122
+persistence,mae_csf_pctpt,3,0.022930258,0.014195806
+persistence,mse_brain_union,3,0.004057225,0.001375256
+persistence,ssim_brain_union,3,0.935662230,0.007126020
