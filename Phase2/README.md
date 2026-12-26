@@ -1,4 +1,34 @@
-# Phase 2 — BrLP reproduction pilot
+# Phase 2 — BrLP longitudinal MRI experiments
+
+## Extended evaluation (26 December 2026)
+
+**Completed:** 75 single-image LM predictions in A01 and 312 sequence-aware DCM predictions across A01, A02, B01, C01, C02 and C03. There are 335 unique target scans from 120 unique individuals. These are separate configurations, not pooled results.
+
+| Metric | LM A01 | DCM (six batches) |
+|---|---:|---:|
+| SSIM ↑ | 0.9122 | 0.9136 |
+| MSE ↓ | 0.00461 | 0.00474 |
+| Hippocampus ↓ | 0.02267 | 0.02637 |
+| Amygdala ↓ | 0.01404 | 0.01869 |
+| Lateral ventricle ↓ | 0.23776 | 0.34839 |
+| Thalamus ↓ | 0.03523 | 0.03274 |
+| CSF ↓ | 0.87751 | 0.66480 |
+
+![Extended seven-metric study](extended_evaluation/figures/01_primary_metrics.png)
+
+- [Extended evaluation documentation and all figures](extended_evaluation/README.md)
+- [Complete English research report (PDF)](extended_evaluation/BrLP_Phase2_Complete_Report.pdf)
+- [Persian conversational presentation script](extended_evaluation/BrLP_Phase2_Persian_Presentation.md)
+- [All aggregate statistics and archive inventory](extended_evaluation/aggregate/)
+- [Reproducible analysis and figure tools](extended_evaluation/tools/) and [available generic source snapshot](extended_evaluation/source_snapshot/)
+
+SSIM is close to the matching paper references, but Copy is a strong baseline. The data support a transparent partial reproduction, not clinical or exact benchmark validation. **No participant-level data or private MRI archives are released.** New uncertainty plots are based on scalar uncertainty; genuine voxel maps require the original saved MRI and latent banks.
+
+---
+
+## Historical three-subject pilot
+
+The original pilot report is retained below for reference. It is not pooled with the extended study.
 
 Reproduction of Brain Latent Progression (BrLP) on three longitudinal T1-weighted MRI pairs for a biomedical image analysis project. The official released weights were used for inference, not retraining. One baseline MRI was used per subject; ground-truth follow-up images were reserved for evaluation.
 

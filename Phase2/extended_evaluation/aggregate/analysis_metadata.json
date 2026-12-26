@@ -1,0 +1,12 @@
+{
+  "lm_targets": 75,
+  "dcm_targets": 312,
+  "overlap_subjects": 20,
+  "overlap_targets": 52,
+  "matched_lm_months": 47.90384615384615,
+  "matched_dcm_months": 31.78846153846154,
+  "matched_same_source": 11,
+  "unique_subjects": 120,
+  "unique_target_images": 335,
+  "analysis": "10,000 resamples of subject clusters, seed 42; target-weighted and equal-subject summaries; Holm within each seven-endpoint group; all non-primary group analysis exploratory"
+}

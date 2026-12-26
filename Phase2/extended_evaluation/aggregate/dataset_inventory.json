@@ -1,0 +1,122 @@
+[
+  {
+    "split": "test",
+    "archive": "BrLP_ADNI_TEST_C05.zip",
+    "bytes": 1408284845,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "test",
+    "archive": "BrLP_ADNI_TEST_C04.zip",
+    "bytes": 1677865694,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "test",
+    "archive": "BrLP_ADNI_TEST_C03.zip",
+    "bytes": 1692768031,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "test",
+    "archive": "BrLP_ADNI_TEST_A02.zip",
+    "bytes": 1697178483,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "test",
+    "archive": "BrLP_ADNI_TEST_B01.zip",
+    "bytes": 1704983260,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "test",
+    "archive": "BrLP_ADNI_TEST_C02.zip",
+    "bytes": 1696368583,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "test",
+    "archive": "BrLP_ADNI_TEST_A01.zip",
+    "bytes": 1697246142,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "test",
+    "archive": "BrLP_ADNI_TEST_C01.zip",
+    "bytes": 1690832072,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "train",
+    "archive": "BrLP_ADNI_TRAIN_B01_B02.zip",
+    "bytes": 1416321643,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "train",
+    "archive": "BrLP_ADNI_TRAIN_C14.zip",
+    "bytes": 1676904352,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "train",
+    "archive": "BrLP_ADNI_TRAIN_C13.zip",
+    "bytes": 1678632877,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "train",
+    "archive": "BrLP_ADNI_TRAIN_C12.zip",
+    "bytes": 1674908297,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "train",
+    "archive": "BrLP_ADNI_TRAIN_C11.zip",
+    "bytes": 1780459660,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "train",
+    "archive": "BrLP_ADNI_TRAIN_C04.zip",
+    "bytes": 718965948,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "train",
+    "archive": "BrLP_ADNI_TRAIN_C03.zip",
+    "bytes": 717095383,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "train",
+    "archive": "BrLP_ADNI_TRAIN_C02.zip",
+    "bytes": 718646377,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "train",
+    "archive": "BrLP_ADNI_TRAIN_C01.zip",
+    "bytes": 717265034,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "validation",
+    "archive": "BrLP_ADNI_VALID_C03.zip",
+    "bytes": 502078532,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "validation",
+    "archive": "BrLP_ADNI_VALID_C02.zip",
+    "bytes": 360527916,
+    "checksum_sidecar": true
+  },
+  {
+    "split": "validation",
+    "archive": "BrLP_ADNI_VALID_C01.zip",
+    "bytes": 358344516,
+    "checksum_sidecar": true
+  }
+]

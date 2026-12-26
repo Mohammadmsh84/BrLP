@@ -1,0 +1,63 @@
+{
+  "dcm": {
+    "targets": 312,
+    "expected": 312,
+    "missing": 0,
+    "n_subjects": 120,
+    "cohort_complete": true,
+    "paper_las": true,
+    "signature": {
+      "pilot": false,
+      "auxiliary": "dcm",
+      "dcm_sha": {
+        "cn": "e2d1a419922c0d710cc5ca4b6539bbae284990f17ac17fd1a683bbe4674ad5b5",
+        "mci": "019774777ed08a5b784d8db7f51ef8034384c1165dc5309510a8403cb0b2815d",
+        "ad": "4d5e0350a20e07cb1821c7f38df9fba592c762c8c69b414e91ead639b364dff5"
+      },
+      "runner_sha": "3c73ec345563e45d2bbcef93f4898d4352cd3d9d0d6dabd0257cad5a91d05f54",
+      "common_sha": "465364b7020482690a7b2581add09cf60da377e90a6716220c1426c9021183ea",
+      "labels_sha": "0cff0c31bd9944930438bc979b5587f27c811595f9d7d6ce2d7aa77d2d37342e",
+      "model_sha": null,
+      "config_sha": "dbaa9891da512af8952b5cd7437fe2b6e3e02ca71bf85dbd71122146e1db5409",
+      "weights_sha": {
+        "autoencoder": "218c4390e21fd0059a79d65936a22e21bd8a4bbbdeb76e9c973ff2b7b3cf5306",
+        "unet": "c796763923f71e460899b5f9f41bec5941433a1d0fded2dc478e7217fb728fe7",
+        "controlnet": "93a00e35237416c4e50b95666d45ef4363d713e317da35d7f55965bbdd03130a"
+      },
+      "lm_dx": null,
+      "network_dx": "baseline",
+      "m": 64,
+      "batch": 4,
+      "seed": 42,
+      "device": "cuda",
+      "ddim_steps": 25,
+      "eval_sha": "8a9fa1fb70f28d7144a1c7fd3e289620a0e8bae4a2d7300922cf94e5c4f12b56",
+      "map_sha": "e209b4e2415ff0fe7b28a09b6d6ea3328e76afbea22a4302892393e029222eaf",
+      "wrapper_sha": "a69b6e922a45efc9a1efe52e417a716b7c9afdc7ff9c41ec90c8a96481b28450",
+      "seg_sha": "f190bfd742f450ef3ca2c9df9ed4d2e0232b3a74471da5e51b7770bacdf80c3e",
+      "seg": "SynthSeg 2.0 standard fast / torch",
+      "port_sha": [
+        "04f2541a1b6fc4d99092a8d5e6dfbce971b6a0e9591ba79179549769b4ddc0e8",
+        "4151183f78cd556df638fc6dd33fc1918f43312aca4b7409d88515834e1fe1d1"
+      ]
+    },
+    "records_sha": "0d22f638e934395fe14d39e9924551bbffbf479226302f21c0bccba01f85885a"
+  },
+  "lm": {
+    "n": 75,
+    "metrics_sha256": "c022e9115009b33ab7a39a31e2cdf4295e91a2f530a120905efe32327766172e",
+    "configuration_sha256": "d30f5cecad95d57507a73dcb4e04a43778ba6beb6e4a39df70094b4f6f86da62"
+  },
+  "source_snapshot_sha256": {
+    "source_snapshot/seg_net.py": "4151183f78cd556df638fc6dd33fc1918f43312aca4b7409d88515834e1fe1d1",
+    "source_snapshot/inputs.py": "cd7421dce0e91845a81bed7bded408bafd2d0dd3e3885b30c380fe5310657846",
+    "source_snapshot/eval_batch.py": "1197479043f20e8b16abcf0baf62aad4c6ce8f8bad11c631975154bac267fb7f",
+    "source_snapshot/extract_lm_volumes.py": "0cff0c31bd9944930438bc979b5587f27c811595f9d7d6ce2d7aa77d2d37342e",
+    "source_snapshot/infer.py": "621351b843e2ca0665de70b6246ae1a00750ed380ce689377750831125220ea7",
+    "source_snapshot/voxel_uncertainty.py": "c2ad1368af5e5842fd4d0a9e899d5ec200e9c10c81ed2a3f94cb0a20aab1655b",
+    "source_snapshot/seg_io.py": "04f2541a1b6fc4d99092a8d5e6dfbce971b6a0e9591ba79179549769b4ddc0e8",
+    "source_snapshot/lm_common.py": "465364b7020482690a7b2581add09cf60da377e90a6716220c1426c9021183ea",
+    "source_snapshot/queue_single_image.py": "96e53f705cd5bdaa28bfd931df51f66278b0a648b5062a9911c7542edb1dcdfd",
+    "source_snapshot/self-contained-evaluation/evaluate.py": "8a9fa1fb70f28d7144a1c7fd3e289620a0e8bae4a2d7300922cf94e5c4f12b56"
+  }
+}
